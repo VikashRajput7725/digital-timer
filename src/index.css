@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* import React from "react";
+import { useState } from "react";
+import "./index.css";
+export default function App() {
+  const [count, setCount] = useState(25);
+  const [start, setStart] = useState(false);
+
+  return (
+    <div className="app-container">
+      <div className="digital-timer-container">
+        <h1 className="heading">Digital Timer</h1>
+        <div className="timer-container">
+          <div className="timer-card">
+            <div className="timer-display-container">
+              <h1 className="timer">{count < 9 ? `0${count}` : { count }}</h1>
+              <p className="timer-status">{start ? "Paused" : "Running"}</p>
+            </div>
+          </div>
+        </div>
+        <div className="timer-controller-container">
+          <div className="timer-controller-card">
+            <div className="timer-controller">
+              <div className="timer-controller-button-container">
+                <button
+                  className="timer-controller-button"
+                  type="button"
+                  onClick={() => setStart(!start)}
+                >
+                  {start ? (
+                    <img
+                      src="https://assets.ccbp.in/frontend/react-js/play-icon-img.png"
+                      alt="play icon"
+                      className="play-icon"
+                    />
+                  ) : (
+                    <img
+                      src="https://assets.ccbp.in/frontend/react-js/pause-icon-img.png"
+                      alt="pause icon"
+                      className="pause-icon"
+                    />
+                  )}
+                  <h1 className="start-pause-heading">
+                    {start ? "Pause" : "Start"}
+                  </h1>
+                </button>
+                <button
+                  className="timer-controller-button"
+                  type="button"
+                  onClick={() => setCount(25)}
+                >
+                  <img
+                    src="https://assets.ccbp.in/frontend/react-js/reset-icon-img.png"
+                    alt="reset icon"
+                    className="reset-icon"
+                  />
+                  <h1 className="reset">Reset</h1>
+                </button>
+              </div>
+            </div>
+            <div className="set-timer-container">
+              <p className="set-timer-text">Set Timer Limit</p>
+              <div className="set-timer-button-container">
+                <button
+                  className="set-timer-button"
+                  type="button"
+                  onClick={() => setCount(count - 1)}
+                >
+                  -
+                </button>
+                <div className="timer-limit-container">
+                  <p className="timer-limit">{count}</p>
+                </div>
+                <button
+                  className="set-timer-button"
+                  type="button"
+                  onClick={() => setCount(count + 1)}
+                >
+                  +
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+ */
